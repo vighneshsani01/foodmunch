@@ -1,0 +1,244 @@
+html,
+body {
+    margin: 0px;
+    padding: 0px;
+    scrollbar-width: none;
+}
+
+html {
+    scroll-padding-top: 60px;
+}
+
+
+h1,
+p,
+button {
+    overflow-wrap: anywhere;
+}
+
+.text_georgia {
+    font-family: "Georgia";
+}
+
+.text_roboto {
+    font-family: "Roboto";
+}
+
+.text_monospace {
+    font-family: 'Monospace';
+}
+
+.text_italic {
+    font-style: italic;
+}
+
+.text_shadow {
+    text-shadow: 2px 2px 0px #000000;
+}
+
+.card-para-color {
+    color: #7b8794;
+}
+
+/* home section */
+.navbar_logo {
+    width: 30px;
+    height: auto;
+}
+
+.navbar_style {
+    -webkit-backdrop-filter: blur(10px) brightness(120%);
+    transition: 0.3s ease;
+    background: rgba(255, 255, 255, 0.25);
+    backdrop-filter: blur(20px) saturate(160%);
+}
+
+.navbar_links {
+    color: #6B6B6B !important;
+    font-weight: 500 !important;
+    font-family: 'Roboto' !important;
+}
+
+.navbar_links:hover {
+    background-color: #FFFFFF1A;
+    border-radius: 5px;
+    transform: scale(1.05);
+    color: #000000 !important;
+}
+
+.banner_bg_container {
+    background-image: url('https://d2clawv67efefq.cloudfront.net/ccbp-responsive-website/foodmunch-banner-bg.png');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    min-height: 100vh;
+}
+
+.navbar_another_button {
+    background: rgba(255, 255, 255, 0.25);
+    border: 2px solid #ffffff;
+    padding: 10px 22px;
+    border-radius: 6px;
+    font-weight: 500;
+    color: #ffffff;
+    transition: 0.3s ease;
+}
+
+.navbar_another_button:hover {
+    background: linear-gradient(135deg, #FFD76F, #E59B1A);
+    border: none;
+    transform: scale(1.04);
+}
+
+
+/* whychoose us section */
+
+.why-choose-us-section-bg-container {
+
+    /*  
+    background: linear-gradient(135deg, #FFFDE7, #FFFFFF);
+    background: linear-gradient(135deg, #FFFCE6, #FFF9C4);
+    background: linear-gradient(135deg, #FFFFF0, #FFFDE1);
+    background: linear-gradient(135deg, #E3F2FD, #FFF9C4);
+    background: linear-gradient(135deg, #FFF3E0, #FFF9C4);
+*/
+
+    background: linear-gradient(135deg, #ffffff, #FFFEEF);
+}
+
+.skills_offcanvas {
+    background-color: #0000001A !important;
+    backdrop-filter: blur(40px) !important;
+    filter: brightness(175%) !important;
+    color: white !important;
+    transition: all 1s ease-in-out;
+}
+
+@media (min-width: 768px) {
+    .vh-md-100 {
+        height: 80vh;
+    }
+
+    .w-md-100 {
+        min-width: 100% !important;
+    }
+}
+
+/* explore menu section */
+
+.explore-menu-section {
+    background: linear-gradient(135deg, #FFFEEF, #ffffff);
+}
+
+@media (max-width: 768px) {
+    .rounded-col-0 {
+        border-radius: 0px !important;
+    }
+}
+
+
+/* healthy food section */
+
+.healthy-food-section-bg-container {
+    background: linear-gradient(135deg, #ffffff, #FFFEEF);
+}
+
+.healthy-food-watch-video-button {
+    background: linear-gradient(135deg, #F2C94C, #D98A0B);
+    padding: 10px 22px;
+    border-radius: 6px;
+    font-weight: 500;
+    color: #ffffff;
+    transition: 0.3s ease;
+    border: none;
+}
+
+.healthy-food-watch-video-button:hover {
+    background: linear-gradient(135deg, #FFD76F, #E59B1A);
+    border: none;
+    transform: scale(1.04);
+}
+
+.healthy-food-image:hover {
+    transform: scale(1.05);
+    transition: 0.5s;
+}
+
+/* delivery and payments section */
+
+.delivery-payments-section-bg-container {
+    background: linear-gradient(135deg, #FFFEEF, #ffffff);
+}
+
+.delivery-and-payments-image:hover {
+    transform: scale(1.05);
+    transition: 0.5s;
+}
+
+.delivery-and-payments-icons:hover {
+    transform: scale(1.05);
+    transition: 0.2s;
+    filter: brightness(150%);
+}
+
+/* follow us section */
+
+.follow-us-bg-container {
+    background-color: #ffffff;
+    height: 50vh;
+}
+
+.follow-us-section-icons {
+    color: #6B6B6B;
+    font-size: 40px;
+    background-color: #FFFEEF;
+    padding: 15px;
+}
+
+.follow-us-section-icons:hover {
+    background-color: #ffffff;
+    transform: scale(1.20);
+    transition: 0.5s;
+}
+
+/* footer section */
+
+.footer_section_bg_container {
+    background: linear-gradient(135deg, #0d2436, #152c3e, #1e3746);
+}
+
+.para_color_footer {
+    color: #5a7184;
+}
+
+.footer_section_icons {
+    color: #0d2436;
+    font-size: 24px;
+    background-color: #5a7184;
+}
+
+.footer_section_icons:hover {
+    color: #0d2436;
+    background-color: violet;
+}
+
+.footer_section_paras:hover {
+    color: violet;
+}
+
+.footer_section_image {
+    width: 70px;
+}
+
+.footer_section_image:hover {
+    transform: scale(1.05);
+    transition: 0.3s;
+    filter: brightness(150%);
+}
+
+.footer_hr_line {
+    height: 3px;
+    background-color: violet;
+}
+
+/* background: linear-gradient(135deg, #1E1B4B, #0F172A); footer section bg color */

@@ -1,0 +1,669 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <!-- Title -->
+    <link rel="icon" type="image/png"
+        href="https://static.vecteezy.com/system/resources/thumbnails/006/627/351/small_2x/floral-heraldic-luxury-circle-logo-template-in-for-restaurant-royalty-boutique-cafe-hotel-jewelry-fashion-and-other-illustration-vector.jpg">
+    <title>
+        Food Munch
+    </title>
+
+    <!-- For responsive  -->
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+
+    <!-- FontAwesome Kit -->
+    <script src="https://kit.fontawesome.com/23d3da6a4a.js" crossorigin="anonymous"></script>
+
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous" />
+
+    <!-- Link with CSS -->
+    <link rel="stylesheet" type="text/css" href="style.css" />
+</head>
+
+<body>
+    <!-- Navbar and banner section -->
+    <div id="homesection">
+        <!-- Navbar -->
+        <div>
+            <nav class="navbar navbar-expand-lg navbar-white fixed-top navbar_style">
+                <div class="container-fluid">
+                    <a class="navbar-brand" href="#homesection">
+                        <div class="d-flex flex-row">
+                            <img src="https://static.vecteezy.com/system/resources/thumbnails/006/627/351/small_2x/floral-heraldic-luxury-circle-logo-template-in-for-restaurant-royalty-boutique-cafe-hotel-jewelry-fashion-and-other-illustration-vector.jpg"
+                                alt="Logo" class="navbar_logo rounded-5 me-2" />
+                            <div class="d-flex flex-column justify-content-center h-100">
+                                <h1 class="text-dark fs-4 fw-semibold text_italic text_georgia m-0">VSicon</h1>
+                            </div>
+                        </div>
+                    </a>
+                    <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                        data-bs-target="#navbarNavAltMarkup" aria-controls="navbarNavAltMarkup" aria-expanded="false"
+                        aria-label="Toggle navigation">
+                        <span class="navbar-toggler-icon"></span>
+                    </button>
+                    <div class="collapse navbar-collapse" id="navbarNavAltMarkup">
+                        <div class="navbar-nav ms-auto">
+                            <a class="nav-link active navbar_links" aria-current="page" href="#homesection">Home</a>
+                            <a class="nav-link navbar_links" href="#exploremenuesection">Menu</a>
+                            <a class="nav-link navbar_links" href="#deliveryandpaymentssection">Payments</a>
+                            <a class="nav-link navbar_links" href="#followussection">Follow Us</a>
+                        </div>
+                    </div>
+                </div>
+            </nav>
+        </div>
+
+        <!-- Banner -->
+        <div class="banner_bg_container w-100 d-flex flex-column justify-content-center align-items-center">
+            <div class="text-center p-5">
+                <h1 class="text-white text_georgia fs-1 fw-bold mb-3 mt-3">Get Delicious Food Anytime</h1>
+                <p class="text-white text_roboto fs-6 mb-3">Eat Smart & Healthy</p>
+                <a href="#exploremenuesection"><button class="navbar_another_button m-1 text_roboto mb-3">Explore
+                        Menu</button></a>
+                <a href="https://www.zomato.com/solapur/restaurants?order-online=1"><button
+                        class="navbar_another_button m-1 text_roboto mb-3">View More</button></a>
+            </div>
+        </div>
+    </div>
+
+    <!-- why choose us section -->
+    <div class="why-choose-us-section-bg-container pt-5 pb-5" id="whychooseussection">
+        <div class="container">
+            <div class="row">
+                <div class="col-12 mb-4">
+                    <div>
+                        <h1 class="text-dark text_georgia fs-1 fw-bold">Why Choose Us?</h1>
+                        <p class="text-dark text_roboto fs-6">
+                            We use both original recipes and classic versions of famous food
+                            items.
+                        </p>
+                    </div>
+                </div>
+                <div class="col-12 col-md-6 col-lg-4 mb-4" data-bs-target="#offcanvasTop1" aria-controls="offcanvasTop1"
+                    data-bs-toggle="offcanvas">
+                    <div class="bg-white rounded-4 p-4 h-100 shadow-sm text-center">
+                        <img src="https://d2clawv67efefq.cloudfront.net/ccbp-responsive-website/food-serve.png"
+                            class="img-fluid w-50 mb-2" />
+                        <h1 class="fs-3 text_roboto text-dark">Food Service</h1>
+                        <p class="fs-6 text_roboto card-para-color">Experience fine dining at
+                            the comfort of your
+                            home. All our orders are
+                            carefully packed and
+                            arranged to give you the
+                            nothing less than
+                            perfect.</p>
+                    </div>
+                </div>
+                <div class="col-12 col-md-6 col-lg-4 mb-4" data-bs-target="#offcanvasTop2" aria-controls="offcanvasTop2"
+                    data-bs-toggle="offcanvas">
+                    <div class="bg-white rounded-4 p-4 h-100 shadow-sm text-center">
+                        <img src="https://d2clawv67efefq.cloudfront.net/ccbp-responsive-website/fruits-img.png"
+                            class="img-fluid w-50 mb-2" />
+                        <h1 class="fs-3 text_roboto text-dark">Fresh Food</h1>
+                        <p class="fs-6 text_roboto card-para-color">The Fresh Food group
+                            provides fresh-cut fruits
+                            and vegetables directly
+                            picked from our partner
+                            farms and farm houses
+                            so that you always get
+                            them tree to plate.</p>
+                    </div>
+                </div>
+                <div class="col-12 col-md-6 col-lg-4 mb-4" data-bs-target="#offcanvasTop3" aria-controls="offcanvasTop3"
+                    data-bs-toggle="offcanvas">
+                    <div class="bg-white rounded-4 p-4 h-100 shadow-sm text-center">
+                        <img src="https://d2clawv67efefq.cloudfront.net/ccbp-responsive-website/offers-img.png"
+                            class="img-fluid w-50 mb-2" />
+                        <h1 class="fs-3 text_roboto text-dark">Best Offers</h1>
+                        <p class="fs-6 text_roboto card-para-color">Food Coupons & Offers
+                            upto <span class="text-dark fw-bold">50% Off</span> and
+                            Exclusive Promo Codes
+                            on All Online Food
+                            Orders.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- why choose us off-canvas bundal -->
+        <div class="offcanvas offcanvas-top min-vh-100 skills_offcanvas" tabindex="-1" id="offcanvasTop1"
+            aria-labelledby="offcanvasTopLabel">
+            <div class="offcanvas-header">
+                <h5 class="offcanvas-title fs-2 text_georgia fw-bold" id="offcanvasTopLabel">Food Service</h5>
+                <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close"
+                    style="filter: invert(1) brightness(200%) !important;"></button>
+            </div>
+            <div class="offcanvas-body">
+                <div class="container">
+                    <div class="row vh-md-100">
+                        <div class="col-12 col-md-6 col-lg-5 col-xl-4">
+                            <div class="text-center mb-5 mb-md-0">
+                                <img src="https://d2clawv67efefq.cloudfront.net/ccbp-responsive-website/food-serve.png"
+                                    class="w-75 w-md-100 rounded-5" />
+                            </div>
+                        </div>
+                        <div class="col-12 col-md-6 col-lg-7 col-xl-8">
+                            <div class="vh-md-100 overflow-auto" style="scrollbar-width: none;">
+                                <p class="text_roboto fs-5 mb-4">Food service is a broad industry that focuses on
+                                    preparing, serving, and delivering food to customers in various settings. It
+                                    includes restaurants, cafés, canteens, hotels, food trucks, catering services, and
+                                    even online food delivery platforms. The main goal of food service is to provide
+                                    safe, tasty, and hygienic meals that meet customer expectations. With the growth of
+                                    urban lifestyles and busy schedules, people increasingly rely on food service
+                                    businesses for convenient meal options. This makes the industry one of the
+                                    fastest-growing sectors worldwide, offering both employment and entrepreneurial
+                                    opportunities.</p>
+                                <p class="text_roboto fs-5 mb-4">An important part of food service is the workflow that
+                                    moves food from the kitchen to the customer. This involves menu planning, purchasing
+                                    raw ingredients, storing them safely, preparing and cooking food, and finally
+                                    serving it in an appealing way. Each step must follow strict hygiene standards to
+                                    prevent contamination. Food handlers need proper training in cooking techniques,
+                                    temperature control, and cleanliness. In many places, government regulations require
+                                    food service outlets to follow health codes and maintain quality inspections. Good
+                                    food service also focuses on customer experience—clean dining areas, friendly staff,
+                                    quick service, and efficient handling of orders.</p>
+                                <p class="text_roboto fs-5 mb-4">Technology has transformed the food service industry in
+                                    recent years. Digital menus, automated kitchen equipment, POS systems, and online
+                                    ordering apps have made it easier for businesses to operate smoothly. Cloud
+                                    kitchens, which prepare food exclusively for online delivery, have become popular
+                                    because they reduce costs and increase convenience. Customers can now order food
+                                    through apps, track deliveries, and pay online. Social media also plays a major
+                                    role, as customers often check reviews and photos before choosing where to eat.
+                                    Technology not only improves speed and accuracy but also helps businesses analyze
+                                    customer preferences and plan better.</p>
+                                <p class="text_roboto fs-5 mb-4">The food service industry continues to evolve as
+                                    customer needs change. Many businesses are now focusing on healthier menus,
+                                    sustainability, and eco-friendly packaging. There is a growing demand for
+                                    low-calorie meals, plant-based options, and food made from fresh, locally sourced
+                                    ingredients. Food service outlets are also becoming more inclusive by offering
+                                    allergy-friendly and gluten-free choices. Whether it is a small local stall or a
+                                    large hotel chain, successful food service businesses prioritize quality, hygiene,
+                                    customer satisfaction, and innovation. As cities grow and lifestyles shift, food
+                                    service will remain an essential part of everyday life.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="offcanvas offcanvas-top min-vh-100 skills_offcanvas" tabindex="-1" id="offcanvasTop2"
+            aria-labelledby="offcanvasTopLabel">
+            <div class="offcanvas-header">
+                <h5 class="offcanvas-title fs-2 text_georgia fw-bold" id="offcanvasTopLabel">Fresh Food</h5>
+                <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close"
+                    style="filter: invert(1) brightness(200%) !important;"></button>
+            </div>
+            <div class="offcanvas-body">
+                <div class="container">
+                    <div class="row vh-md-100">
+                        <div class="col-12 col-md-6 col-lg-5 col-xl-4">
+                            <div class="text-center mb-5 mb-md-0">
+                                <img src="https://d2clawv67efefq.cloudfront.net/ccbp-responsive-website/fruits-img.png"
+                                    class="w-75 w-md-100 rounded-5" />
+                            </div>
+                        </div>
+                        <div class="col-12 col-md-6 col-lg-7 col-xl-8">
+                            <div class="vh-md-100 overflow-auto" style="scrollbar-width: none;">
+                                <p class="text_roboto fs-5 mb-4">Fresh food refers to food items that are consumed in
+                                    their natural state without undergoing heavy processing or long-term preservation.
+                                    This includes fruits, vegetables, milk, eggs, meat, fish, and grains that are sold
+                                    shortly after being harvested or produced. Fresh foods retain most of their natural
+                                    nutrients because they are not exposed to chemicals, preservatives, or artificial
+                                    treatments. As a result, they generally taste better, look more vibrant, and offer
+                                    higher nutritional value compared to heavily processed foods. People prefer fresh
+                                    food because it supports a healthy lifestyle and provides essential vitamins,
+                                    minerals, and fiber that the body needs for daily functioning.</p>
+                                <p class="text_roboto fs-5 mb-4">The journey of fresh food from the farm to the consumer
+                                    is known as the supply chain, and it plays a major role in maintaining freshness.
+                                    After harvesting, fresh produce needs to be handled carefully, cleaned properly, and
+                                    transported in controlled environments to maintain its quality. In many countries,
+                                    cold storage and refrigerated vehicles are used to slow down spoilage and keep food
+                                    safe. Fresh meat, seafood, and dairy products require strict temperature control to
+                                    prevent bacterial growth. Even in small markets or local shops, vendors often
+                                    prioritize selling fresh food quickly to avoid waste. This makes freshness not only
+                                    a quality factor but also a responsibility for sellers.</p>
+                                <p class="text_roboto fs-5 mb-4">Fresh food offers many health benefits. Since it
+                                    contains more natural nutrients, it supports better digestion, improves energy
+                                    levels, strengthens immunity, and reduces the risk of lifestyle-related illnesses.
+                                    For example, fresh fruits provide vitamins that help protect the body, while fresh
+                                    vegetables offer fiber for a healthy digestive system. Unlike packaged snacks or
+                                    fast foods, fresh foods rarely contain added sugars, unhealthy fats, or artificial
+                                    flavors. Recently, people have become more aware of the importance of clean eating,
+                                    leading to higher demand for fresh produce and organic farming methods. Schools,
+                                    workplaces, and fitness communities also encourage including fresh food in daily
+                                    meals.
+                                <p>
+                                <p class="text_roboto fs-5 mb-4">In today's world, choosing fresh food is not only about
+                                    health but also about sustainability. Buying locally grown fresh food supports
+                                    farmers and reduces the carbon footprint caused by long-distance transportation.
+                                    Many restaurants and households now prefer farm-to-table ingredients to ensure
+                                    natural taste and quality. Fresh food also reduces packaging waste because it is
+                                    often sold without plastic wraps or containers. As awareness grows, more people are
+                                    turning toward fresh, natural food choices that benefit both personal health and the
+                                    environment.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="offcanvas offcanvas-top min-vh-100 skills_offcanvas" tabindex="-1" id="offcanvasTop3"
+            aria-labelledby="offcanvasTopLabel">
+            <div class="offcanvas-header">
+                <h5 class="offcanvas-title fs-2 text_georgia fw-bold" id="offcanvasTopLabel">Best Offers</h5>
+                <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close"
+                    style="filter: invert(1) brightness(200%) !important;"></button>
+            </div>
+            <div class="offcanvas-body">
+                <div class="container">
+                    <div class="row vh-md-100">
+                        <div class="col-12 col-md-6 col-lg-5 col-xl-4">
+                            <div class="text-center mb-5 mb-md-0">
+                                <img src="https://d2clawv67efefq.cloudfront.net/ccbp-responsive-website/offers-img.png"
+                                    class="w-75 w-md-100 rounded-5" />
+                            </div>
+                        </div>
+                        <div class="col-12 col-md-6 col-lg-7 col-xl-8">
+                            <div class="vh-md-100 overflow-auto" style="scrollbar-width: none;">
+                                <p class="text_roboto fs-5 mb-4">Best offers for food on online platforms have become a
+                                    major attraction for customers who prefer ordering meals from the comfort of their
+                                    homes. Food delivery apps like Swiggy, Zomato, and Uber Eats (in some regions)
+                                    provide a wide variety of deals to make ordering affordable and convenient. These
+                                    offers often appear during lunch and dinner hours, weekends, or festival seasons,
+                                    allowing users to enjoy their favorite dishes at reduced prices. The main purpose of
+                                    these offers is to provide value for money while encouraging more people to order
+                                    food online instead of dining out.</p>
+                                <p class="text_roboto fs-5 mb-4">Online food platforms use different types of offers to
+                                    cater to various customer preferences. Some common examples include percentage
+                                    discounts like “30% off,” flat cash reductions such as “₹100 off,” and special deals
+                                    like “Buy 1 Get 1 Free.” Many restaurants also provide combo offers where customers
+                                    can get two or three items together at a lower price. Additionally, delivery apps
+                                    offer free delivery during special hours or for members who subscribe to premium
+                                    plans. Wallet cashback, coupon codes, and bank-specific offers also help customers
+                                    reduce the final bill amount.</p>
+                                <p class="text_roboto fs-5 mb-4">These online food offers benefit both customers and
+                                    restaurants. Customers enjoy affordable meals and get the chance to try new cuisines
+                                    or restaurants at a lower cost. Restaurants, on the other hand, receive more orders
+                                    during peak and non-peak hours, helping them increase sales and gain new customers.
+                                    During festivals or weekends, food delivery apps run mega campaigns with bigger
+                                    discounts to attract large numbers of users. Limited-time deals, pop-up offers, and
+                                    app-exclusive discounts help create urgency and excitement among customers, making
+                                    them more likely to place orders quickly.</p>
+                                <p class="text_roboto fs-5 mb-4">Best offers for online food have also influenced buying
+                                    habits. Many people plan their meals based on available discounts, choosing
+                                    restaurants that provide the best value. Some apps offer personalized deals
+                                    depending on a user's past orders, location, or favorite cuisine. Loyalty programs
+                                    give additional benefits such as extra discounts, early access to offers, and reward
+                                    points. However, it's important for customers to check the terms and conditions,
+                                    such as minimum order value or delivery charges. When used wisely, online food
+                                    offers make ordering delicious meals both enjoyable and budget-friendly.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- explore menu section -->
+    <div class="explore-menu-section pb-5" id="exploremenuesection">
+        <div class="container">
+            <div class="row">
+                <div class="col-12 mb-4">
+                    <div>
+                        <h1 class="text-dark text_georgia fs-1 fw-bold">Explore Menu</h1>
+                    </div>
+                </div>
+                <div class="col-12 col-md-6 col-lg-4 col-xl-3 mb-4">
+                    <div class="text-start p-3 rounded-4 bg-white shadow-lg h-100">
+                        <a href="https://www.zomato.com/solapur/restaurants?order-online=1">
+                            <img src="https://d2clawv67efefq.cloudfront.net/ccbp-responsive-website/em-ginger-fried-img.png"
+                                class="img-fluid w-100 rounded-4 mb-3" />
+                        </a>
+                        <h1 class="text_roboto fs-5 text-dark fw-medium">Non-Veg Starters</h1>
+                        <a href="https://www.zomato.com/solapur/restaurants?order-online=1" class="text-warning"
+                            style="text-decoration: none;">View
+                            All -></a>
+                    </div>
+                </div>
+                <div class="col-12 col-md-6 col-lg-4 col-xl-3 mb-4">
+                    <div class="text-start p-3 rounded-4 bg-white shadow-lg h-100">
+                        <a href="https://www.zomato.com/solapur/restaurants?order-online=1">
+                            <img src="https://d2clawv67efefq.cloudfront.net/ccbp-responsive-website/em-veg-starters-img.png"
+                                class="img-fluid w-100 rounded-4 mb-3" />
+                        </a>
+                        <h1 class="text_roboto fs-5 text-dark fw-medium">Veg Starters</h1>
+                        <a href="https://www.zomato.com/solapur/restaurants?order-online=1" class="text-warning"
+                            style="text-decoration: none;">View
+                            All -></a>
+                    </div>
+                </div>
+                <div class="col-12 col-md-6 col-lg-4 col-xl-3 mb-4">
+                    <div class="text-start p-3 rounded-4 bg-white shadow-lg h-100">
+                        <a href="https://www.zomato.com/solapur/restaurants?order-online=1">
+                            <img src="https://d2clawv67efefq.cloudfront.net/ccbp-responsive-website/em-soup-img.png"
+                                class="img-fluid w-100 rounded-4 mb-3" />
+                        </a>
+                        <h1 class="text_roboto fs-5 text-dark fw-medium">Soups</h1>
+                        <a href="https://www.zomato.com/solapur/restaurants?order-online=1" class="text-warning"
+                            style="text-decoration: none;">View
+                            All -></a>
+                    </div>
+                </div>
+                <div class="col-12 col-md-6 col-lg-4 col-xl-3 mb-4">
+                    <div class="text-start p-3 rounded-4 bg-white shadow-lg h-100">
+                        <a href="https://www.zomato.com/solapur/restaurants?order-online=1">
+                            <img src="https://d2clawv67efefq.cloudfront.net/ccbp-responsive-website/em-grilled-seafood-img.png"
+                                class="img-fluid w-100 rounded-4 mb-3" />
+                        </a>
+                        <h1 class="text_roboto fs-5 text-dark fw-medium">Fish & Sea food</h1>
+                        <a href="https://www.zomato.com/solapur/restaurants?order-online=1" class="text-warning"
+                            style="text-decoration: none;">View
+                            All -></a>
+                    </div>
+                </div>
+                <div class="col-12 col-md-6 col-lg-4 col-xl-3 mb-4">
+                    <div class="text-start p-3 rounded-4 bg-white shadow-lg h-100">
+                        <a href="https://www.zomato.com/solapur/restaurants?order-online=1">
+                            <img src="https://d2clawv67efefq.cloudfront.net/ccbp-responsive-website/em-hyderabadi-biryani-img.png"
+                                class="img-fluid w-100 rounded-4 mb-3" />
+                        </a>
+                        <h1 class="text_roboto fs-5 text-dark fw-medium">Main Course</h1>
+                        <a href="https://www.zomato.com/solapur/restaurants?order-online=1" class="text-warning"
+                            style="text-decoration: none;">View
+                            All -></a>
+                    </div>
+                </div>
+                <div class="col-12 col-md-6 col-lg-4 col-xl-3 mb-4">
+                    <div class="text-start p-3 rounded-4 bg-white shadow-lg h-100">
+                        <a href="https://www.zomato.com/solapur/restaurants?order-online=1">
+                            <img src="https://d2clawv67efefq.cloudfront.net/ccbp-responsive-website/em-mushroom-noodles-img.png"
+                                class="img-fluid w-100 rounded-4 mb-3" />
+                        </a>
+                        <h1 class="text_roboto fs-5 text-dark fw-medium">Noodles</h1>
+                        <a href="https://www.zomato.com/solapur/restaurants?order-online=1" class="text-warning"
+                            style="text-decoration: none;">View
+                            All -></a>
+                    </div>
+                </div>
+                <div class="col-12 col-md-6 col-lg-4 col-xl-3 mb-4">
+                    <div class="text-start p-3 rounded-4 bg-white shadow-lg h-100">
+                        <a href="https://www.zomato.com/solapur/restaurants?order-online=1">
+                            <img src="https://d2clawv67efefq.cloudfront.net/ccbp-responsive-website/em-gluten-img.png"
+                                class="img-fluid w-100 rounded-4 mb-3" />
+                        </a>
+                        <h1 class="text_roboto fs-5 text-dark fw-medium">Salads</h1>
+                        <a href="https://www.zomato.com/solapur/restaurants?order-online=1" class="text-warning"
+                            style="text-decoration: none;">View
+                            All -></a>
+                    </div>
+                </div>
+                <div class="col-12 col-md-6 col-lg-4 col-xl-3 mb-4">
+                    <div class="text-start p-3 rounded-4 bg-white shadow-lg h-100">
+                        <a href="https://www.zomato.com/solapur/restaurants?order-online=1">
+                            <img src="https://d2clawv67efefq.cloudfront.net/ccbp-responsive-website/em-coffee-bourbon-img.png"
+                                class="img-fluid w-100 rounded-4 mb-3" />
+                        </a>
+                        <h1 class="text_roboto fs-5 text-dark fw-medium">Desserts</h1>
+                        <a href="https://www.zomato.com/solapur/restaurants?order-online=1" class="text-warning"
+                            style="text-decoration: none;">View
+                            All -></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- video section -->
+    <div class="video-section-bg-container pb-5" id="videosection">
+        <div class="p-md-5" style="position: relative; padding-top: 0px !important; padding-bottom: 0px !important;">
+            <video src="https://b.zmtcdn.com/data/file_assets/2627bbed9d6c068e50d2aadcca11ddbb1743095925.mp4" autoplay
+                loop muted playsinline class="w-100 rounded-3 rounded-col-0"
+                style="overflow-clip-margin: content-box; height: 90vh; width: 100%; object-fit: cover; display: block">
+            </video>
+            <div style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%);"
+                class="text-center p-4 w-75">
+                <h1 class="text-white text_georgia fs-1 fw-bold">Enjoy the Delicious food with your friends and family
+                </h1>
+                <p class="text-white text_roboto fs-6 d-none d-sm-inline">Online food ordering makes your favorite meals
+                    just a click away. Whether you’re craving a quick
+                    snack, a comforting dinner, or exploring new cuisines, you can browse menus, customize your dishes,
+                    and place your order instantly.</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- healthy food section -->
+    <div class="healthy-food-section-bg-container pb-5" id="healthyfoodsection">
+        <div class="container">
+            <div class="row">
+                <div class="col-12 mb-0 mb-md-4">
+                    <div>
+                        <h1 class="text-dark text_georgia fs-1 fw-bold">Healthy Food</h1>
+                    </div>
+                </div>
+                <div class="col-12 col-md-6">
+                    <div class="d-none d-md-block text-center h-100 p-2">
+                        <a href="https://www.zomato.com/"><img
+                                src="https://res.cloudinary.com/dgbwlxusq/image/upload/e_background_removal/f_png/v1765043395/healthy-food-plate-img_wksuo0.png"
+                                class="img-fluid w-75 healthy-food-image" />
+                        </a>
+                    </div>
+                </div>
+                <div class="col-12 col-md-6">
+                    <div class="text-center text-md-start d-flex flex-column justify-content-center h-100 p-4"
+                        style="padding-bottom: 0px !important;">
+                        <a href="https://www.zomato.com/"><img
+                                src="https://res.cloudinary.com/dgbwlxusq/image/upload/e_background_removal/f_png/v1765043395/healthy-food-plate-img_wksuo0.png"
+                                class="img-fluid w-75 m-auto text-center d-md-none mb-3 healthy-food-image" />
+                        </a>
+                        <h1 class="text-dark fs-3 text_roboto fw-medium mb-3">Fresh, Healthy, Organic, Delicious Fruits
+                        </h1>
+                        <p class="text-dark fs-6 text_roboto mb-3">Say no to harmful chemicals and go fully organic with
+                            our range of fresh fruits and veggies. Pamper your
+                            body and your senses with the true and unadulterated
+                            gifts from mother nature. with the true and
+                            unadulterated gifts from mother nature.</p>
+                        <a href="https://en.wikipedia.org/wiki/Healthy_food"><button
+                                class="healthy-food-watch-video-button text_roboto">Read More</button></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- delivery and payments section -->
+    <div class="delivery-payments-section-bg-container pb-5" id="deliveryandpaymentssection">
+        <div class="container">
+            <div class="row">
+                <div class="col-12 col-md-6">
+                    <div class="text-center text-md-start p-4" style="padding-bottom: 0px !important;">
+                        <h1 class="text-dark text_georgia fs-1 fw-bold mb-3 text-start">Delivery and Payment</h1>
+                        <a
+                            href="https://www.cobrief.app/resources/legal-glossary/payment-and-delivery-overview-definition-and-example/">
+                            <img src="https://d2clawv67efefq.cloudfront.net/ccbp-responsive-website/delivery-payment-section-img.png"
+                                class="img-fluid w-75 delivery-and-payments-image d-md-none mb-2" />
+                        </a>
+                        <p class="text-dark text_roboto fs-6 mb-3">Enjoy hassle-free payment with the plenitude of
+                            payment options available for you. Get live tracking
+                            and locate your food on a live map. It's quite a sight to
+                            see your food arrive to your door. Plus, you get a 5%
+                            discount on every order every time you pay online.</p>
+                        <a href="https://en.wikipedia.org/wiki/Payment_system">
+                            <button class="healthy-food-watch-video-button text_roboto mb-3">Read More</button>
+                        </a>
+                        <div class="d-flex flex-row w-75">
+                            <div class="container">
+                                <div class="row">
+                                    <div class="col-3">
+                                        <div class="d-flex flex-column justify-content-center h-100">
+                                            <a href="https://www.visa.com/en-us">
+                                                <img src="https://d2clawv67efefq.cloudfront.net/ccbp-responsive-website/visa-card-img.png"
+                                                    class="img-fluid w-100 delivery-and-payments-icons" />
+                                            </a>
+                                        </div>
+                                    </div>
+                                    <div class="col-3">
+                                        <div class="d-flex flex-column justify-content-center h-100">
+                                            <a href="https://www.mastercard.com/global/en.html">
+                                                <img src="https://d2clawv67efefq.cloudfront.net/ccbp-responsive-website/master-card-img.png"
+                                                    class="img-fluid w-100 delivery-and-payments-icons" />
+                                            </a>
+                                        </div>
+                                    </div>
+                                    <div class="col-3">
+                                        <div class="d-flex flex-column justify-content-center h-100">
+                                            <a href="https://www.paypal.com/in/home">
+                                                <img src="https://d2clawv67efefq.cloudfront.net/ccbp-responsive-website/paypal-card-img.png"
+                                                    class="img-fluid w-100 delivery-and-payments-icons" />
+                                            </a>
+                                        </div>
+                                    </div>
+                                    <div class="col-3">
+                                        <div class="d-flex flex-column justify-content-center h-100">
+                                            <a href="https://www.americanexpress.com/en-in/">
+                                                <img src="https://d2clawv67efefq.cloudfront.net/ccbp-responsive-website/american-express-img.png"
+                                                    class="img-fluid w-100 delivery-and-payments-icons" />
+                                            </a>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6">
+                    <div class="text-center d-none d-md-flex flex-column justify-content-center h-100">
+                        <a
+                            href="https://www.cobrief.app/resources/legal-glossary/payment-and-delivery-overview-definition-and-example/">
+                            <img src="https://d2clawv67efefq.cloudfront.net/ccbp-responsive-website/delivery-payment-section-img.png"
+                                class="img-fluid w-75 delivery-and-payments-image" />
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- follow us section -->
+    <div class="follow-us-bg-container d-flex flex-column justify-content-center align-items-center"
+        id="followussection">
+        <div class="container">
+            <div class="row">
+                <div class="col-12">
+                    <div class="text-center">
+                        <h1 class="text-dark text_georgia fs-1 fw-bold">Follow Us</h1>
+                        <div>
+                            <a href="https://www.google.com" target="_blank" rel="noopener noreferrer"
+                                style="color: #ffffff !important;"><i
+                                    class="fa-brands fa-google follow-us-section-icons text-info m-1 rounded-5"></i>
+                            </a>
+                            <a href="https://x.com/vighneshSani" target="_blank" rel="noopener noreferrer"
+                                style="color: #ffffff !important;"><i
+                                    class="fa-brands fa-twitter  follow-us-section-icons m-1 text-dark rounded-5"></i>
+                            </a>
+                            <a href="https://www.instagram.com" target="_blank" rel="noopener noreferrer"
+                                style="color: #ffffff !important;"><i
+                                    class="fa-brands fa-instagram  follow-us-section-icons m-1 text-danger rounded-5"></i>
+                            </a>
+                            <a href="https://www.linkedin.com/in/vighnesh-sani/" target="_blank"
+                                rel="noopener noreferrer" style="color: #ffffff !important;"><i
+                                    class="fa-brands fa-linkedin  follow-us-section-icons text-primary m-1 rounded-5"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- footer section -->
+    <div class="footer_section_bg_container pt-5 pb-5" id="footersection">
+        <div class="container">
+            <div class="row">
+                <div class="col-12 col-md-6 col-lg-3 mb-3">
+                    <div class="text-center text-md-start h-100">
+                        <img src="https://static.vecteezy.com/system/resources/thumbnails/006/627/351/small_2x/floral-heraldic-luxury-circle-logo-template-in-for-restaurant-royalty-boutique-cafe-hotel-jewelry-fashion-and-other-illustration-vector.jpg"
+                            alt="Logo" class="mb-3 rounded-5 footer_section_image" />
+                        <div class="mb-3">
+                            <a href="https://www.google.com" target="_blank" rel="noopener noreferrer"><i
+                                    class="fa-brands fa-google footer_section_icons p-2 m-1 rounded-5"></i></a>
+                            <a href="https://x.com/vighneshSani" target="_blank" rel="noopener noreferrer"><i
+                                    class="fa-brands fa-twitter  footer_section_icons p-2 m-1 rounded-5"></i></a>
+                            <a href="https://www.instagram.com" target="_blank" rel="noopener noreferrer"><i
+                                    class="fa-brands fa-instagram  footer_section_icons p-2 m-1 rounded-5"></i></a>
+                            <a href="https://www.linkedin.com/in/vighnesh-sani/" target="_blank"
+                                rel="noopener noreferrer"><i
+                                    class="fa-brands fa-linkedin  footer_section_icons p-2 m-1 rounded-5"></i></a>
+                        </div>
+                        <p class="para_color_footer fs-6 text_roboto footer_section_paras d-inline">39, Ayur Vigyan
+                            Nagar, New Delhi, India.</p>
+                    </div>
+                </div>
+                <div class="col-6 col-lg-3 mb-3">
+                    <div class="h-100">
+                        <h1 class="fs-5 text_roboto para_color_footer footer_section_paras d-inline">Get to know us</h1>
+                        <br />
+                        <p class="para_color_footer fs-6 text_roboto mb-1 footer_section_paras d-inline">About us</p>
+                        <br />
+                        <p class="para_color_footer fs-6 text_roboto mb-1 footer_section_paras d-inline">Career</p>
+                        <br />
+                        <p class="para_color_footer fs-6 text_roboto mb-1 footer_section_paras d-inline">Press Releases
+                        </p><br />
+                        <p class="para_color_footer fs-6 text_roboto mb-1 footer_section_paras d-inline">Gift a smile
+                        </p><br />
+                    </div>
+                </div>
+                <div class="col-6 col-lg-3 mb-3">
+                    <div class="h-100">
+                        <h1 class="fs-5 text_roboto para_color_footer footer_section_paras d-inline">Contact with Us
+                        </h1><br />
+                        <p class="para_color_footer fs-6 text_roboto mb-1 footer_section_paras d-inline">Facebook</p>
+                        <br />
+                        <p class="para_color_footer fs-6 text_roboto mb-1 footer_section_paras d-inline">Twitter</p>
+                        <br />
+                        <p class="para_color_footer fs-6 text_roboto mb-1 footer_section_paras d-inline">Instagram</p>
+                        <br />
+                    </div>
+                </div>
+                <div class="col-6 col-lg-3 mb-3">
+                    <div class="h-100">
+                        <h1 class="fs-5 text_roboto para_color_footer footer_section_paras d-inline">Let Us Help You
+                        </h1><br />
+                        <p class="para_color_footer fs-6 text_roboto mb-1 footer_section_paras d-inline">100% Purchase
+                            Protection</p><br />
+                        <p class="para_color_footer fs-6 text_roboto mb-1 footer_section_paras d-inline">Your Account
+                        </p><br />
+                        <p class="para_color_footer fs-6 text_roboto mb-1 footer_section_paras d-inline">Return Center
+                        </p><br />
+                        <p class="para_color_footer fs-6 text_roboto mb-1 footer_section_paras d-inline">Help</p><br />
+                    </div>
+                </div>
+                <div class="col-12">
+                    <hr class="footer_hr_line">
+                </div>
+                <div class="col-12">
+                    <div class="text-center">
+                        <h1 class="fs-5 text_roboto para_color_footer footer_section_paras d-inline">@2025 by Vighnesh
+                            Sani. Created with <span class="text_italic fw-bold">VSicon.</span></h1><br />
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Bootstrap 5 JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz"
+        crossorigin="anonymous"></script>
+</body>
+
+</html>
